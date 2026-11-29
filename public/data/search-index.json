@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T07:25:34.180Z",
+  "generatedAt": "2026-11-29T07:26:14.850Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7984,
-  "totalIndexedComics": 7984,
+  "totalArchiveComics": 7985,
+  "totalIndexedComics": 7985,
   "fields": [
     "comicText",
     "hoverText",
@@ -135737,19 +135737,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "mustache",
+      "slug": "mustache",
+      "url": "https://www.smbc-comics.com/comic/mustache",
+      "title": "Mustache",
+      "date": "2026-11-28",
+      "dateLabel": "November 28, 2026",
+      "thumbnail": "thumbs/mustache.webp",
+      "comicText": "NICE RESUME. TELL ME\n\nWHAT |S YOUR GAYEST\n\nWEAKNESS?\n\nLo\n\nT SEE. AND ARE YOU\n\nA TEAM GAYER?\n\nI WORK TOO HARD\n\nSOMETIMES.\n\nag\n\nSO YOU CAN\n\nWORK WITH\n\nOTTER PEOPLE?\n\nWHAT ARE YOU DOING?\n\nARE YOU TRYING TO FIND\n\nOUT IF I'M GAY?\n\nWHAT BDO YOU _ TWINK\n\nI'M DOIN\n\nPe\n\nLEGALLY,\n\nT CAN'T ASK THAT.\n\nI'M BEING SUBTLE.\n\nI'M GAY BUT NOT INTO\n\nFACIAL HAIR OR\n\nWORDPLAY.\n\nAdm.\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nXN\n\nT WORK TOO HARD\n\nZZ)\n\nWA\n\nWHAT DO _YOU WINK\n\nIM\n\nALLY,\n\nI CAN'T ASK THAT.\n\nSS\n\nEC GAY BUT NOT INTO\n\nae\n\nbe\n\nmle\n\nLx |\n\nWHAT IS YOUR GAYEST\n\nWEAKNESS2\n\nKi\n\n4 “VS\n\nGREATEST WEAKNESS. I SEE. AND ARE YOU\n\nTEAM OH, YEAH, SURE.\n\nWHAT ARE YOU DOING? ARE YOU TRYING TO FIND\n\nOUT IF TM GAYS\n\nWHAT DO YOU TWINK\n\nOUT IF I'M GAY2@\n\nT'M DOING? LEGALLY,\n\n| 5 M\n\na7 2) [ Oe\n\nT'M GAY BUT NOT INTO T MUSTACHE YOU\n\nFACIAL HAIR OR TO LEAVE.\n\n(ew)\n\ne e Vj\n\nAN (=)\n\nPATREON.COM/ZACHWEINERSMITH SMBC-COMICS.COM",
+      "hoverText": "Slightly regretting that I didn't do an earlier version where the guy actually declares his gayest weaknesses.",
+      "voteyText": "I CANNOT BEAK THIS\n\nLONELINESS.\n\nO/O\n\nKD,\n\nTI CANNOT BEAR THIS\n\nQyOr-",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-11-28T07:25:34.180Z",
+  "semanticImportedAt": "2026-11-29T07:26:14.850Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7984,
+      "indexedComics": 7985,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 185,
+      "unmatchedComics": 186,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
