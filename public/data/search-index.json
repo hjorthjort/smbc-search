@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T07:26:14.850Z",
+  "generatedAt": "2026-11-30T07:32:06.787Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7985,
-  "totalIndexedComics": 7985,
+  "totalArchiveComics": 7986,
+  "totalIndexedComics": 7986,
   "fields": [
     "comicText",
     "hoverText",
@@ -135754,19 +135754,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "pray-3",
+      "slug": "pray-3",
+      "url": "https://www.smbc-comics.com/comic/pray-3",
+      "title": "Pray",
+      "date": "2026-11-29",
+      "dateLabel": "November 29, 2026",
+      "thumbnail": "thumbs/pray-3.webp",
+      "comicText": "YOU KNOW KIDDO\n\nI STILL PRAY FOR You,\n\nEVERY NIGHT.\n\n‘ee\n\naw\n\nYOU Too.\n\nT LOVE\n\nPLEASE INTERCEDE\n\nON BEHALF OF MY\n\nDUMBFUCK SON.\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nT STILL PRAY FOR YOu,\n\nLax,\n\nI LOVE\n\nPLEASE NAERCEDE\n\n(Gy\n\nE€ NX\n\noO",
+      "hoverText": "Watch over him lord, for he is as trainwrecks are.",
+      "voteyText": "LEAD HIM NOT INTO\n\nTEMPTATION, BUT DELIVER\n\nHIM FROM BEING A\n\nSHI1-FOR-BRAING.\n\nSHIT-FOR-BRAING.",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-11-29T07:26:14.850Z",
+  "semanticImportedAt": "2026-11-30T07:32:06.787Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7985,
+      "indexedComics": 7986,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 186,
+      "unmatchedComics": 187,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
