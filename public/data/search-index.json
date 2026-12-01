@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T07:32:06.787Z",
+  "generatedAt": "2026-12-01T07:38:49.902Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7986,
-  "totalIndexedComics": 7986,
+  "totalArchiveComics": 7987,
+  "totalIndexedComics": 7987,
   "fields": [
     "comicText",
     "hoverText",
@@ -135771,19 +135771,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "nose-elf",
+      "slug": "nose-elf",
+      "url": "https://www.smbc-comics.com/comic/nose-elf",
+      "title": "Nose Elf",
+      "date": "2026-11-30",
+      "dateLabel": "November 30, 2026",
+      "thumbnail": "thumbs/nose-elf.webp",
+      "comicText": "STEVEN\n\nINSIDE YOU\n\nEee Me THERE IS\n\nTHERE IS NOSE ELF.\n\nNO S\n\nLA\n\nmd\n\nNOSE ELF.\n\nit\n\n(aN\n\nWHAT DID YOU THINK\n\nOF COURSE THERE IS\n\nWE WERE SAYING?\n\nTHERES A NOSGE-ELF.\n\nHE CRAWLED UP YOUR NOSE\n\nAND IS SYNONYMOUS\n\nTHAT THERES\n\nWITH YOUR EXPERIENTIAL\n\nNO SELF.\n\nREALITY.\n\nNO HOMUNCULUS\n\nGAZING AT THE\n\nTHEATER OF REALITY\n\nHAVING CONSCIOUS\n\nYOU-NESS\n\nfi\n\nI'M ANX\\OUS\n\nFOOD WILL\n\nFIX (Tl. =\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\noO Oo\n\n30% OFF ON OUR\n\nEXISTING INVENTORY\n\nUM\n\n\\ sp\n\nEND OF YEAR =\n\nmane\n\nTO Je\n\nnuary\n\nth 2C\n\nINSIDE ME THERE IS\n\nae\n\nA\n\nTHERES A\n\nOF COUR BRE Re \\s.\n\nHE Sates. oe Nobg NOSE\n\nAND IS SYN\n\nwa owe EXPERIENTIAL\n\nHAVING CONSCIO!\n\nal\n\nSALE!\n\n) pA AAPOOB Kr\n\nSTEVEN... INSIDE YOU, INSIDE ME THERE IS\n\nTHERE IS NOSE ELF. NO SELF.\n\nfe Sy\n\n° é : “y e | ® Y\n\ny < ary : L 7%\n\nWHAT DID YOU THINK OF COURSE THERE IS.\n\nWE WERE SAYING? THERES A NOGE-ELF.\n\nTHAT THERES WITH YOUR EXPERIENTIAL\n\nNO SELF. REALITY.\n\nNO HOMUNCULUOS\n\nOn x\n\nTM ANXIOUS. $5\n\nI'M ANXIOUS. :\n\nEKITS\n\nLf \\\n\nPATREON.COM/ZACHWEINERSMITH SMBC-COMICS.COM\n\nras ay\n\na 30% OFF ON OUR iy\n\njis END OF YEAR =?\n\nvy, ' RS \" Januar NZUZ",
+      "hoverText": "What did you think we were crazy? No self? Jesus.",
+      "voteyText": "FOOD DID NOT FIX IT.\n\nMAYBE FOOD WILL FIX IT?",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-11-30T07:32:06.787Z",
+  "semanticImportedAt": "2026-12-01T07:38:49.902Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7986,
+      "indexedComics": 7987,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 187,
+      "unmatchedComics": 188,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
