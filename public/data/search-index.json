@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T07:38:49.902Z",
+  "generatedAt": "2026-12-02T07:37:40.016Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7987,
-  "totalIndexedComics": 7987,
+  "totalArchiveComics": 7988,
+  "totalIndexedComics": 7988,
   "fields": [
     "comicText",
     "hoverText",
@@ -135788,19 +135788,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "kill-2",
+      "slug": "kill-2",
+      "url": "https://www.smbc-comics.com/comic/kill-2",
+      "title": "Kill",
+      "date": "2026-12-01",
+      "dateLabel": "December 1, 2026",
+      "thumbnail": "thumbs/kill-2.webp",
+      "comicText": "I'VE BEEN STEALING YOUR MONEY,\n\nSLCEEPING WITH YO\n\nINA BILL YOU\n\nANDO 17'S ALL Wi eegei 3a\n\nAck ee SH/T\n\nEVER SINCE YoU STARTED\n\nDAY-TRADING/\n\nWa lind\n\noC\n\nA\n\nSs\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nSCEEPING WITH YOUR Fi\n\nWY,\n\nmM\n\nMLL YOU\n\nANDO IT'S ALL BECAUSE YOU'VE\n\nBECOME A SMUG SACK OF SHIT\n\nEVER SINCE YOU ST\n\nDAY-TRADINGS\n\nRL\n\nWa i\n\nECH. THIS WAS\n\nALREADY PRICED IN.\n\nPr.\n\nLt\n\nia",
+      "hoverText": "I wonder if any traders have this on their graves.",
+      "voteyText": "EFFICIENT MURDE\n\nHYPOTHESIS. READ A BOOK",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-01T07:38:49.902Z",
+  "semanticImportedAt": "2026-12-02T07:37:40.016Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7987,
+      "indexedComics": 7988,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 188,
+      "unmatchedComics": 189,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
