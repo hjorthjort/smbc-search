@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T07:37:40.016Z",
+  "generatedAt": "2026-12-03T07:38:08.656Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7988,
-  "totalIndexedComics": 7988,
+  "totalArchiveComics": 7989,
+  "totalIndexedComics": 7989,
   "fields": [
     "comicText",
     "hoverText",
@@ -135805,19 +135805,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "hem",
+      "slug": "hem",
+      "url": "https://www.smbc-comics.com/comic/hem",
+      "title": "Hem",
+      "date": "2026-12-02",
+      "dateLabel": "December 2, 2026",
+      "thumbnail": "thumbs/hem.webp",
+      "comicText": "IF YOU WANT To BE SAD TODA\n\nIMAGINE YOUR FAVORITE 20TH CentuRy AUTHOR\n\nHAVING TO BLILD AN ONLINE BRAND.\n\n(3) hem_writes\n\neee\n\nCY Paris, France\n\nOY QV\n\nLiked by f_scott_fitz_official, g-steinz and others\n\nhem_writes Hi chat, it's me Hemingway, here\n\nin PARIS FRANCE, in search of the best ever baguette.\n\nCheck out my book The Sun Also Rises, which is a\n\npost-war coming of age story about how love doesn't\n\nalways go as planned! Link in bio! #bookstagram\n\n\\F YOU WANT TO BE SAD TODA\n\nHAVING TO BUILD AN ONLINE BRAND.\n\n) hem_writes\n\nlavis, Feance\n\nYAV",
+      "hoverText": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement.",
+      "voteyText": "NOW TO GO NOT GET\n\nDRUNK, SHOOT THINGS,\n\nAND HAVE SEX, BECAUSE\n\nVIDEO GAMES GOT\n\nREALLY GOOD\n\nVIDEO GAMES\n\nri",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-02T07:37:40.016Z",
+  "semanticImportedAt": "2026-12-03T07:38:08.656Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7988,
+      "indexedComics": 7989,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 189,
+      "unmatchedComics": 190,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
