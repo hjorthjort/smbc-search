@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T07:38:08.656Z",
+  "generatedAt": "2026-12-04T07:29:38.617Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7989,
-  "totalIndexedComics": 7989,
+  "totalArchiveComics": 7990,
+  "totalIndexedComics": 7990,
   "fields": [
     "comicText",
     "hoverText",
@@ -135822,19 +135822,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "clip",
+      "slug": "clip",
+      "url": "https://www.smbc-comics.com/comic/clip",
+      "title": "Clip",
+      "date": "2026-12-03",
+      "dateLabel": "December 3, 2026",
+      "thumbnail": "thumbs/clip.webp",
+      "comicText": "WHAT THE-WHERE DID\n\nTHESE COME FROMP\n\nWERE THEY ALWAYS HERE?\n\nIT'S HAPPENING/\n\nWE'RE TOO LATE /\n\nLy\n\nPrank idea: Double the paperclips in an\n\nAI alignment researcher’s office every day\n\nand see how long it takes them to notice.\n\nTHESE COME FROM?\n\nhw\n\niy\n\nYe\n\nPrank idea: Double the pai\n\nerclips in an\n\nAl alignment researcher's office every day",
+      "hoverText": "Please, METR. I will personally pay for up to 2^12 paperclips.",
+      "voteyText": "(IF ANYONE\n\nACTUALLY DOES\n\nTHIS, PLEASE\n\nPLEASE MAKE\n\nTHE DATA\n\nPUBLIC)\n\nPCE: ISE MAKE\n\nATA,",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-03T07:38:08.656Z",
+  "semanticImportedAt": "2026-12-04T07:29:38.617Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7989,
+      "indexedComics": 7990,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 190,
+      "unmatchedComics": 191,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
