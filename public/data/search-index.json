@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T07:29:38.617Z",
+  "generatedAt": "2026-12-05T07:26:17.780Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7990,
-  "totalIndexedComics": 7990,
+  "totalArchiveComics": 7991,
+  "totalIndexedComics": 7991,
   "fields": [
     "comicText",
     "hoverText",
@@ -135839,19 +135839,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "mona",
+      "slug": "mona",
+      "url": "https://www.smbc-comics.com/comic/mona",
+      "title": "Mona",
+      "date": "2026-12-04",
+      "dateLabel": "December 4, 2026",
+      "thumbnail": "thumbs/mona.webp",
+      "comicText": "BECAUSE IT GOT STOLEN IN\n\nWORLD FAMOUS?\n\nWHY IS THE MONA LISA\n\n1911 AND FOR TWO YEARS\n\nTHERE WAS AN EMPTY WALL\n\nIN THE LOUVRE AND\n\nNEWSPAPERS RAN STORIES\n\nABOUT—WAIT, SORRY.\n\nwe%\n\ngE\n\nCA,\n\nWOULD YoU LIKE THE TRUTH,\n\nWHICH |S HISTORICALLY\n\nCONTINGENT, OR SOME\n\nACADEMIC SOUNDING\n\nBULLSHIT?\n\nove\n\nLEONARDOS UNIQUE USE OF LANDSCAPE\n\nEMPHASIZES THE CONNECTION BETWEEN\n\nHUMANITY AND NATURE.\n\nIN\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nTHERE WAS AN GMeTY WALL\n\nIN_THE LOUVRE At\n\nbs\n\nawa \\\n\nUK.\n\nWHICH IS HISTORICALLY\n\nLEONARDO'S UNIQUE USE OF LANDSCAPE,",
+      "hoverText": "Not to brag, but I have a BA in ASB.",
+      "voteyText": "I'S A GOOD PAINTING BUT\n\nIT'D BE FUNNIER WITH\n\nA FONNY CAPTION.\n\nIT'S A GOOD PAINTING BUT\n\nA FUNNY CAPTION,\n\nITD BE FUNNIER WITH",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-04T07:29:38.617Z",
+  "semanticImportedAt": "2026-12-05T07:26:17.780Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7990,
+      "indexedComics": 7991,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 191,
+      "unmatchedComics": 192,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
