@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T07:26:17.780Z",
+  "generatedAt": "2026-12-06T07:25:46.039Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7991,
-  "totalIndexedComics": 7991,
+  "totalArchiveComics": 7992,
+  "totalIndexedComics": 7992,
   "fields": [
     "comicText",
     "hoverText",
@@ -135856,19 +135856,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "fate",
+      "slug": "fate",
+      "url": "https://www.smbc-comics.com/comic/fate",
+      "title": "Fate",
+      "date": "2026-12-05",
+      "dateLabel": "December 5, 2026",
+      "thumbnail": "thumbs/fate.webp",
+      "comicText": "T HAVE ACCEPTED MY DOOM\n\nTHE ONIVERSE |S\n\nIN EVERY THO\n\nWICKED AND FATE |S\n\nAND EVERY ACTION/\n\nCRUEL/ CHAOS AND\n\nDEATH WILL AT LEAST\n\nSWALLOW ALL HOPE\n\nTh\n\nTHE ONLY THING\n\nYOU'RE HIRED SKALLAGRIM\n\nTHAT MATTERS IS\n\nTHE DESTROYER\n\nTHE BRIEF LIGHT O\n\nSTRUGGLE IN BETWEEN\n\nDARKNESSES\n\nei\n\n\"MG\n\nbf\n\nLYN\n\nIF I'M LOUD ENOUGH, YOUR\n\nMANAGER WILL GIVE ME THE\n\nMONEY AND ADMONISH YOU\n\nIN MY PRESENCE\n\nI WANT A\n\nYOU ALREADY\n\nPLEASE HAND ME\n\nREFUND\n\nYOUR RECEIPT,\n\nON THESE\n\nFOR ALL IS\n\nCHICKEN\n\nAS DUST/\n\nNUGGETS\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nT HAVE ocr n ey Ay DOOM\n\nTHE UNIVERSE IS\n\nWICKED AND FATE IS\n\nAND EVERY ACTON!\n\nICRUEL/ CHAOS AND\n\nIDEATH WILL AT LEAST\n\nISWALLOW ALL HOPE\n\nTa\n\n‘aw\n\nvf\n\naA\n\n\\F TM LOUD ENOUGH, YOUR\n\nTWANTA\n\nFOR ALLIS\n\ntan",
+      "hoverText": "Later when he returns to slaughter he's way more chill about it.",
+      "voteyText": "I M\\SS BEING\n\nSTABBED.\n\nIMISS BEING\n\nve",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-05T07:26:17.780Z",
+  "semanticImportedAt": "2026-12-06T07:25:46.039Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7991,
+      "indexedComics": 7992,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 192,
+      "unmatchedComics": 193,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
