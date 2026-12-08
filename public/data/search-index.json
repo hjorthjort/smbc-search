@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T07:29:58.138Z",
+  "generatedAt": "2026-12-08T07:27:14.447Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7993,
-  "totalIndexedComics": 7993,
+  "totalArchiveComics": 7994,
+  "totalIndexedComics": 7994,
   "fields": [
     "comicText",
     "hoverText",
@@ -135890,19 +135890,36 @@
       "voteyTextSource": "",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "shared",
+      "slug": "shared",
+      "url": "https://www.smbc-comics.com/comic/shared",
+      "title": "Shared",
+      "date": "2026-12-07",
+      "dateLabel": "December 7, 2026",
+      "thumbnail": "thumbs/shared.webp",
+      "comicText": "PEOPLE TOGETHER\n\nSHARED NEED BRINGS\n\nCREATE TECHNOLOGY.\n\nLACK OF TECHNOLOGY\n\nCREATES NEED.\n\nrm\n\nBL\n\nTECHNOLOGY\n\nELIMINATES NEED.\n\n(you\n\nHERE)\n\nie\n\nni\n\nwilt\n\nLACK OF SHARED NEED\n\nELIMINATES SOCIETY.\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\noe\n\nSs\n\nrz\n\nee\n\nEN st bw\n\nHi\n\nHNN\n\nfs",
+      "hoverText": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
+      "voteyText": "Fe",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-07T07:29:58.138Z",
+  "semanticImportedAt": "2026-12-08T07:27:14.447Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7993,
+      "indexedComics": 7994,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 194,
+      "unmatchedComics": 195,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
