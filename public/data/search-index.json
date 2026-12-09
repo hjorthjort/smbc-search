@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T07:27:14.447Z",
+  "generatedAt": "2026-12-09T07:31:19.381Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7994,
-  "totalIndexedComics": 7994,
+  "totalArchiveComics": 7995,
+  "totalIndexedComics": 7995,
   "fields": [
     "comicText",
     "hoverText",
@@ -135907,19 +135907,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "mantis",
+      "slug": "mantis",
+      "url": "https://www.smbc-comics.com/comic/mantis",
+      "title": "Mantis",
+      "date": "2026-12-08",
+      "dateLabel": "December 8, 2026",
+      "thumbnail": "thumbs/mantis.webp",
+      "comicText": "DADDY LOVE EACH OTHER VERY MUCH THEY SHARE\n\nI GUESS IT'S TIME TO TELL YOU THAT... WHEN A MOMMY AND\n\nA TOGETHER HUG.\n\noe,\n\nREALIZE THE HUG IS OVER\n\nTHE DADDY MANTIS DOESN'T\n\n..DOES IT HURT?\n\nBECAUSE THE MOMMY ATE\n\nITS HEAD,\n\nNO, SWEETIE.\n\nDERFUL.\n\nIT FEELS WONT\n\nONE PERSON.\n\nis\n\ndi\n\nVA\n\nDADDIES ARE UNCONSCIOUS\n\nSTIMULUS-RESPONSE\n\nMACHINES.\n\nAY /\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nIT GUESS IT'S TIME TO TELL YOU THAT... WHEN A MOMMY AND\n\nIDADDY LOVE EACH OTHER VERY MUCH THEY SHARE\n\nIA TOGETHER HUG\n\new,\n\n\\TS HEAD.\n\nIT FEELS WOI\n\nLK\n\nNDERFUL\n\nNN\n\nfR\n\ndl\n\naN\n\nMACHINE:\n\nL\\_Y /\n\nco\n\nLIS\n\nKE\n\ni {I\n\nMA",
+      "hoverText": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
+      "voteyText": "aN\n\nVas\n\nOH GOD\n\nIT'S THE\n\nFEMALE\n\nGAZE\n\n(ou\n\nACTS,\n\n(T'S THE",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-08T07:27:14.447Z",
+  "semanticImportedAt": "2026-12-09T07:31:19.381Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7994,
+      "indexedComics": 7995,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 195,
+      "unmatchedComics": 196,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
