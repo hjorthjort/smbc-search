@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T07:31:19.381Z",
+  "generatedAt": "2026-12-10T07:31:18.306Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7995,
-  "totalIndexedComics": 7995,
+  "totalArchiveComics": 7996,
+  "totalIndexedComics": 7996,
   "fields": [
     "comicText",
     "hoverText",
@@ -135924,19 +135924,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "ray",
+      "slug": "ray",
+      "url": "https://www.smbc-comics.com/comic/ray",
+      "title": "Ray",
+      "date": "2026-12-09",
+      "dateLabel": "December 9, 2026",
+      "thumbnail": "thumbs/ray.webp",
+      "comicText": "STEP 2: COVER TH\n\nSOURCE WITH LEAD EXCEPT\n\nFOR A SINGLE 2 METER\n\nLO\n\nlax\n\nSTEP 5: LOSE ALL FRIENDS\n\nmis\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nSTEP 2: COVER THE\n\nFOR A SINGLE 2 METE!\n\nLONG TUBE\n\nfe\n\noi)\n\nA\n\nag\n\nWz",
+      "hoverText": "My wife didn't think this was funny so I fired gamma rays in every direction.",
+      "voteyText": "",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-09T07:31:19.381Z",
+  "semanticImportedAt": "2026-12-10T07:31:18.306Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7995,
+      "indexedComics": 7996,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 196,
+      "unmatchedComics": 197,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
