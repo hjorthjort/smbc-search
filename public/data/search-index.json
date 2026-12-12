@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T07:30:30.441Z",
+  "generatedAt": "2026-12-12T07:30:13.839Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7997,
-  "totalIndexedComics": 7997,
+  "totalArchiveComics": 7998,
+  "totalIndexedComics": 7998,
   "fields": [
     "comicText",
     "hoverText",
@@ -135958,19 +135958,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "yay",
+      "slug": "yay",
+      "url": "https://www.smbc-comics.com/comic/yay",
+      "title": "Yay",
+      "date": "2026-12-11",
+      "dateLabel": "December 11, 2026",
+      "thumbnail": "thumbs/yay.webp",
+      "comicText": "LOOK KIDS, THE INTERNET ZEPPELIN\n\nHAS ARRIVEDZ IF YOU CATCH A SHORT-FORM\n\nDRAMA ON (TS WAY DOWN, YOU GET A WISH/\n\na4\n\nYyyyy\n\nrh\n\nThe death of public-key cryptography was fantastic.\n\nHAG ARRIVED/ IF YOU CATCH A SHORT-FORM\n\nDRAMA ON ITS WAY DOWN, YOU GET A WISH/\n\nSSO\n\n5y,\n\nYYYY YY",
+      "hoverText": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
+      "voteyText": "DO NOT TOUCH\n\nDADDY'S PRIVATE\n\nPNELMATIC TOBE.\n\nPNELMATIC TUBE.",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-11T07:30:30.441Z",
+  "semanticImportedAt": "2026-12-12T07:30:13.840Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7997,
+      "indexedComics": 7998,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 198,
+      "unmatchedComics": 199,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
