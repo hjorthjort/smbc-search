@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T07:29:33.427Z",
+  "generatedAt": "2026-12-14T07:40:51.617Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 7999,
-  "totalIndexedComics": 7999,
+  "totalArchiveComics": 8000,
+  "totalIndexedComics": 8000,
   "fields": [
     "comicText",
     "hoverText",
@@ -135992,19 +135992,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "clearing",
+      "slug": "clearing",
+      "url": "https://www.smbc-comics.com/comic/clearing",
+      "title": "Clearing",
+      "date": "2026-12-13",
+      "dateLabel": "December 13, 2026",
+      "thumbnail": "thumbs/clearing.webp",
+      "comicText": "WHAT DO\n\nWE TAKE OFF ALL OUR\n\nCLOTHES AND TELL IT TO\n\nVE 007\n\nSOLVE OPEN PROBLEMS IN\n\nCRYPTOGRAPHV.\n\nLy\n\nTHIS INTERACT/\n\nMAY YOON My\n\nINTERACT\n\nMAY V0.\n\nUSAGE POLICY/\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nCHARLOTTE, STOP/ THERES AN AT IN THE CLEARING.\n\n<te/\n\nLo)\n\nPr\n\nDO\n\neC BOw\n\nSOLWE OPEN PROBLEMS IN\n\nCRYPTOGRAPHY.\n\nP=BQP>/\n\nTHIS INTERACTK\n\nTHIS INTERACTIC\n\nMAY VIOLATE My\n\n‘E POLICY/\n\nfh\n\n[ ff\n\nPug",
+      "hoverText": "Tell me the answer or I'll show you my wetlab!",
+      "voteyText": "SHOW ME YOUR PSPACE/\n\nmS\n\naS",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-13T07:29:33.427Z",
+  "semanticImportedAt": "2026-12-14T07:40:51.617Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 7999,
+      "indexedComics": 8000,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 200,
+      "unmatchedComics": 201,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
