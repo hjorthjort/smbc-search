@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T07:40:51.617Z",
+  "generatedAt": "2026-12-15T07:31:41.081Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8000,
-  "totalIndexedComics": 8000,
+  "totalArchiveComics": 8001,
+  "totalIndexedComics": 8001,
   "fields": [
     "comicText",
     "hoverText",
@@ -136009,19 +136009,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "solved-2",
+      "slug": "solved-2",
+      "url": "https://www.smbc-comics.com/comic/solved-2",
+      "title": "Solved",
+      "date": "2026-12-14",
+      "dateLabel": "December 14, 2026",
+      "thumbnail": "thumbs/solved-2.webp",
+      "comicText": "WE HAVE DONE (T/\n\nWOW/ A CURE FOR\n\nAI HAS SOLWED\n\nALL CANCERS/\n\nALL HUMAN\n\nPROBLEMS/\n\nsis\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nAL HAS SOLWED",
+      "hoverText": "His last words are him gurgling that he doesn't get it.",
+      "voteyText": "I BROUGHT THIS KNIFE\n\nTO CUT THE FREE PIE\n\nYOU NOW GET\n\nFOREVER/",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-14T07:40:51.617Z",
+  "semanticImportedAt": "2026-12-15T07:31:41.081Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8000,
+      "indexedComics": 8001,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 201,
+      "unmatchedComics": 202,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
