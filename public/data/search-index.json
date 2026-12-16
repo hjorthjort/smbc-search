@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T07:31:41.081Z",
+  "generatedAt": "2026-12-16T07:25:28.711Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8001,
-  "totalIndexedComics": 8001,
+  "totalArchiveComics": 8002,
+  "totalIndexedComics": 8002,
   "fields": [
     "comicText",
     "hoverText",
@@ -136026,19 +136026,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "aaa-2",
+      "slug": "aaa-2",
+      "url": "https://www.smbc-comics.com/comic/aaa-2",
+      "title": "AAA",
+      "date": "2026-12-15",
+      "dateLabel": "December 15, 2026",
+      "thumbnail": "thumbs/aaa-2.webp",
+      "comicText": "OH MY GODS IT a FINAL EXAM DAY Aba\n\nTAAAAAAAAAAY AAA AAAAAAAAAA/\n\nAAAAAAAAAAAAAAAAAA/\n\niS\n\nI am no longer hired for nude modeling classes\n\nOH MY GODS IT'S FINAL EXAM DAY AND...\n\nIM NOT WEARING ANY CLOTHES’\n\nAAAAAAAAAAA/ AAAAAAAAAAAAAAAS\n\nAAAAAAAAAAAAAAAAAAS\n\nfo\n\nTam no longer hired for nude modeling classes.",
+      "hoverText": "He also starts yelling about how he's flying whenever he gets on a plane.",
+      "voteyText": "I CAN SCREAM FOR THE\n\nFULL THREE HOURS IF\n\nIT WOULD HELP\n\nEULL THREE HOURS IF\n\n(T WOULD HELP",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-15T07:31:41.081Z",
+  "semanticImportedAt": "2026-12-16T07:25:28.711Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8001,
+      "indexedComics": 8002,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 202,
+      "unmatchedComics": 203,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
