@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T07:28:27.152Z",
+  "generatedAt": "2026-12-19T07:26:09.848Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8004,
-  "totalIndexedComics": 8004,
+  "totalArchiveComics": 8005,
+  "totalIndexedComics": 8005,
   "fields": [
     "comicText",
     "hoverText",
@@ -136077,19 +136077,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "ethics-10",
+      "slug": "ethics-10",
+      "url": "https://www.smbc-comics.com/comic/ethics-10",
+      "title": "Ethics",
+      "date": "2026-12-18",
+      "dateLabel": "December 18, 2026",
+      "thumbnail": "thumbs/ethics-10.webp",
+      "comicText": "SEND ONE MILLION BUCKS\n\nOR THE CHILD DIES/\n\nNAN\n\nSOME KID. RANDOM KID. YOU\n\nDON’T KNOW HIM\n\nPHILOSOPHICALLY HE IS\n\nTHE MORAL EQUIVALENT\n\nUTILITARIANG SUCK\n\nOF ae\n\nAT KIDNAPPING.\n\nes @:\n\nSVZ\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nTHEY KEEP HANGING UP.\n\nPHILOSOPHICALLY HE 1S.\n\nOF YOU\n\nHELLO:\n\npee LLO;\n\nUTILITARING SUCK)\n\nSi\n\nPS\n\nCS\n\nwoul\n\nime\n\nSWZ\n\nPATREON.COM/\n\nZACH\n\nJEINERSMITH",
+      "hoverText": "Deontologists would make great kidnappers, but they're not allowed to :/",
+      "voteyText": "CONSIDER FINDING A\n\nRELIGIOUS FAITH AND THE/V/\n\nKIDNAPPING CHILDREN.\n\nRELIGIOUS FAITH AND THEW",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-18T07:28:27.152Z",
+  "semanticImportedAt": "2026-12-19T07:26:09.848Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8004,
+      "indexedComics": 8005,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 205,
+      "unmatchedComics": 206,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
