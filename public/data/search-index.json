@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T07:24:45.645Z",
+  "generatedAt": "2026-12-21T07:28:48.357Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8006,
-  "totalIndexedComics": 8006,
+  "totalArchiveComics": 8007,
+  "totalIndexedComics": 8007,
   "fields": [
     "comicText",
     "hoverText",
@@ -136111,19 +136111,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "fact",
+      "slug": "fact",
+      "url": "https://www.smbc-comics.com/comic/fact",
+      "title": "Fact",
+      "date": "2026-12-20",
+      "dateLabel": "December 20, 2026",
+      "thumbnail": "thumbs/fact.webp",
+      "comicText": "BAM/ I JUST TOTALLY FACT-CHECKED\n\nMY UNCLE ON FACEBOOK.\n\nAH, YOU MEAN YOU\n\nSISYPHFACT-CHECKED HIM.\n\nI created a conjugation for actions that are pointless\n\nMY UNCLE ON FACEBOO!\n\nOU MEAN YOu\n\nNE Ne Nea CHECKED HIM.",
+      "hoverText": "One must imagine the Guy on Facebook happy.",
+      "voteyText": "OH OH, LOOKS LIKE YOU'RE\n\nSISYPHFURIOUS AT ME.\n\nQO) O\n\nyO",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-20T07:24:45.645Z",
+  "semanticImportedAt": "2026-12-21T07:28:48.357Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8006,
+      "indexedComics": 8007,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 207,
+      "unmatchedComics": 208,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
