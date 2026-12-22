@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T07:28:48.357Z",
+  "generatedAt": "2026-12-22T07:26:14.861Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8007,
-  "totalIndexedComics": 8007,
+  "totalArchiveComics": 8008,
+  "totalIndexedComics": 8008,
   "fields": [
     "comicText",
     "hoverText",
@@ -136128,19 +136128,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "math-6",
+      "slug": "math-6",
+      "url": "https://www.smbc-comics.com/comic/math-6",
+      "title": "Math",
+      "date": "2026-12-21",
+      "dateLabel": "December 21, 2026",
+      "thumbnail": "thumbs/math-6.webp",
+      "comicText": "NOW THAT AI DOES ALL\n\nAT \\S FIW/TELY BETTER AT AN\n\nTHE THEOREM-PROVING,\n\nINEINITE TASK/ THERE WILL\n\nIS MATH... OVER?\n\nALWAYS BE WORK FOR\n\nPEOPLE LIKE YOU AND I/\n\nyp\n\nae?\n\nSS\n\nTS\n\nNE!\n\nnN\n\nLN\n\nNe-(1-6.% 10,16}\n\nBA\n\nSH\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nAIL\\S FUW/TELY BETTER AT AN\n\nINEINITE TRSK/ THERE WILL\n\n\\S MATH... OVER >\n\nOF COURSE NOT/\n\nYD\n\nI\n\nWAI\n\nBEHOLD/ T HAVE PROVE!\n\nOVER THE SHITTY NATURALS.\n\n|E COLLATZ CONJECTURE,\n\niO\n\nNe-(1-6,8, 10,165\n\nB4",
+      "hoverText": "And don't get me started in the Shitegers.",
+      "voteyText": "THE CRAP-ASG NATURALS\n\nHOWEVER REMAIN\n\nUNDISTURBED IN THEIR\n\nAUSTERE MYSTERY.\n\nOO\n\nIN.\n\n~yY",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-21T07:28:48.357Z",
+  "semanticImportedAt": "2026-12-22T07:26:14.861Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8007,
+      "indexedComics": 8008,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 208,
+      "unmatchedComics": 209,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
