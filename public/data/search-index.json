@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T07:26:14.861Z",
+  "generatedAt": "2026-12-23T07:27:35.611Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8008,
-  "totalIndexedComics": 8008,
+  "totalArchiveComics": 8009,
+  "totalIndexedComics": 8009,
   "fields": [
     "comicText",
     "hoverText",
@@ -136145,19 +136145,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "rex",
+      "slug": "rex",
+      "url": "https://www.smbc-comics.com/comic/rex",
+      "title": "Rex",
+      "date": "2026-12-22",
+      "dateLabel": "December 22, 2026",
+      "thumbnail": "thumbs/rex.webp",
+      "comicText": "ALMOST THERE... ALMOST\n\n(IT ASN’T NATURAL, DAMMIT/\n\nTHERE. NOW/ LOWER THE\n\nIF THEY ESCAPE, THEY WILL\n\nCRANE WHILE ITS STILL\n\nDESERVE TO KILL US\n\nALL/ WHY? WHY\n\nCAMA\n\nSiti\n\nA\n\n(AX\n\nany\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\n\\TASN'T NATURAL, DAMMIT\n\nASLEEP/\n\nALL WHY? WHYAZ\n\nDs\n\nLiPA\n\n“ie\n\nECAUSE\n\nFl\n\nIN\n\nig\n\nMay\n\niva\n\npoy",
+      "hoverText": "It is my sincere hope that within my lifetime we at least do this to a Woolly Mammoth.",
+      "voteyText": "Wis NS Owe, ually",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-22T07:26:14.861Z",
+  "semanticImportedAt": "2026-12-23T07:27:35.611Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8008,
+      "indexedComics": 8009,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 209,
+      "unmatchedComics": 210,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
