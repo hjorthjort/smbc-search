@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T07:27:35.611Z",
+  "generatedAt": "2026-12-24T07:25:42.888Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8009,
-  "totalIndexedComics": 8009,
+  "totalArchiveComics": 8010,
+  "totalIndexedComics": 8010,
   "fields": [
     "comicText",
     "hoverText",
@@ -136162,19 +136162,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "mime-3",
+      "slug": "mime-3",
+      "url": "https://www.smbc-comics.com/comic/mime-3",
+      "title": "Mime",
+      "date": "2026-12-23",
+      "dateLabel": "December 23, 2026",
+      "thumbnail": "thumbs/mime-3.webp",
+      "comicText": "No\n\nEF\n\nais\n\necame clear 9 months later\n\nthat the mi\n\nme’s invisible condom was not real.\n\nI\n\nSS\n\nen\n\nEE\n\nIt became clear 9 months later\n\nthat the mime’s invisible condom was not real.",
+      "hoverText": "She knew.",
+      "voteyText": "HOW WILL IT TELL BOZO\n\nTHE BABY ISN'T HIS 7/\n\nfe\n\n“A aAXaNd\n\nHOW WILL T TELL BOZO\n\nSANANN!",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-23T07:27:35.611Z",
+  "semanticImportedAt": "2026-12-24T07:25:42.888Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8009,
+      "indexedComics": 8010,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 210,
+      "unmatchedComics": 211,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
