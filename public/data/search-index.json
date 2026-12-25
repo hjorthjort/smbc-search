@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T07:25:42.888Z",
+  "generatedAt": "2026-12-25T07:26:20.492Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8010,
-  "totalIndexedComics": 8010,
+  "totalArchiveComics": 8011,
+  "totalIndexedComics": 8011,
   "fields": [
     "comicText",
     "hoverText",
@@ -136179,19 +136179,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "fly",
+      "slug": "fly",
+      "url": "https://www.smbc-comics.com/comic/fly",
+      "title": "Fly",
+      "date": "2026-12-24",
+      "dateLabel": "December 24, 2026",
+      "thumbnail": "thumbs/fly.webp",
+      "comicText": "WENDY, T KNOW YOU'RE\n\nCAN STILL FLY/ YOU'VE JOST\n\nGROWN UP NOW, BUT YOU\n\nGOT TO THINK HAPPY, HAPPY\n\nTHOUGHTG/ EVEN A GROWNUP\n\nCAN DO THAT/\n\nos\n\nWN\n\nUY\n\ne cD?\n\nan\n\nte\n\nay\n\na te\n\nsf\n\nar\n\n1a\n\neh\n\nof\n\neu\n\noe\n\nLi\n\naa at\n\nMURDERING MY EX/\n\nPRTREON.COM/ ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nCAN STILL FLY/ YOU'VE JUST\n\nTHOUGHTS/ EVEN A GROWNUP\n\nSes\n\nNG's\n\nat\n\naf\" 5\n\n‘WO\n\nSG\n\nba\n\nPATREON.COM/ZACHWEINERSMITH",
+      "hoverText": "Kelly said the last panel was too much, but she looks so serene.",
+      "voteyText": "SHE PEMEMBERS\n\nHOW SHE ALWAYS\n\nWANTED TO BE\n\nA BALLERINA AND\n\nDROPS OUT OF THE\n\nSKY LIKE A ROCK)",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-24T07:25:42.888Z",
+  "semanticImportedAt": "2026-12-25T07:26:20.492Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8010,
+      "indexedComics": 8011,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 211,
+      "unmatchedComics": 212,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
