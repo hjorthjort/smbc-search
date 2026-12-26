@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T07:26:20.492Z",
+  "generatedAt": "2026-12-26T07:25:16.355Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8011,
-  "totalIndexedComics": 8011,
+  "totalArchiveComics": 8012,
+  "totalIndexedComics": 8012,
   "fields": [
     "comicText",
     "hoverText",
@@ -136196,19 +136196,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "pray-4",
+      "slug": "pray-4",
+      "url": "https://www.smbc-comics.com/comic/pray-4",
+      "title": "Pray",
+      "date": "2026-12-25",
+      "dateLabel": "December 25, 2026",
+      "thumbnail": "thumbs/pray-4.webp",
+      "comicText": "HEN, T KNOW OUR YEARS\n\nTOGETHER WERE ROUGH, AND,\n\nWELL I JUST WANT YOU:\n\nTO KNOW, SALLY, THAT\n\nI'M DYIN\n\nRA |\n\nA\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nHEY, T KNOW OUR YEARS\n\nWELL T JUST WANT YOu\n\nTM DYIN\n\nce\n\nr\\. GQ\n\nNIGHTLY.\n\nAY\n\nPO\n\nEIA",
+      "hoverText": "FATALITYYY",
+      "voteyText": "ANS KORE\n\nXY\n\naa\n\nXW ”\n\nPLEASE LORD,\n\nNS\n\nAe, /",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-25T07:26:20.492Z",
+  "semanticImportedAt": "2026-12-26T07:25:16.355Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8011,
+      "indexedComics": 8012,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 212,
+      "unmatchedComics": 213,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
