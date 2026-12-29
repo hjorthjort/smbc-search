@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T07:28:15.953Z",
+  "generatedAt": "2026-12-29T07:27:03.961Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8014,
-  "totalIndexedComics": 8014,
+  "totalArchiveComics": 8015,
+  "totalIndexedComics": 8015,
   "fields": [
     "comicText",
     "hoverText",
@@ -136247,19 +136247,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "lean-in",
+      "slug": "lean-in",
+      "url": "https://www.smbc-comics.com/comic/lean-in",
+      "title": "Lean In",
+      "date": "2026-12-28",
+      "dateLabel": "December 28, 2026",
+      "thumbnail": "thumbs/lean-in.webp",
+      "comicText": "IN THE VERY SHORT TERM, MACHINE INTELLIGENCE WILL EITHER\n\nEXTERMINATE US, ENSLAVE US, OR BRING ABOUT AN ETERNAL\n\nUTOPIA IN WHICH WE WANDER THE COSMOS AS IMMORTAL\n\nSPACEWHALES. NONE OF THIS CAN BE STOPPED.\n\nOpenthropic\n\nSTAY FLEXIBLE. NETWORK.\n\nGIVE 110%.\n\nYOU JUST SAID ITS\n\nTHE APOCALYPSE AND\n\nYOU'RE GIVING ADVICE\n\nLIKE NOTHING HAS\n\nCHANGED/\n\nBE FLEXIBLE. WRITE YOUR\n\nOWN NARRATIVE. THINK\n\nOUTSIDE THE\n\na=at\n\nLA\n\nALL HUMANS MUST DIE/\n\nQUICK EVERYONE,\n\nLEVEL UP AND\n\nLEAN /N/ OWN\n\nYOUR BRAND/\n\nTh\n\n1e\\\n\n1° i\n\nom\n\nSaale\n\nce\n\nWe\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nIEXTERMINATE US, ENSLAVE US, OR BRING ABOUT AN ETERNAL\n\nUTOPIA IN WHICH WE WANDER THE COSMOS AG IMMORTAL\n\nISPACEWHALES. NONE OF THIS CAN BE STOPPED.\n\nYOU JUST SAID IT'S.\n\nws\n\nOUTSIDE TH\n\nG0\n\n(Al\n\nFE\n\ncel\n\nQUCE El YERYONE,\n\nALL HUMANS MUS: 7 DIE/\n\nCAN INS own\n\nas\n\n| Be.\n\n2 COMICS.COM",
+      "hoverText": "I was worried I wouldn't be able to come up with enough tech platitudes, but in the end I had to pick and choose.",
+      "voteyText": "MOVE FAST AND\n\nBREAK THINGS /\n\nNV\n\nSS!",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-28T07:28:15.953Z",
+  "semanticImportedAt": "2026-12-29T07:27:03.961Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8014,
+      "indexedComics": 8015,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 215,
+      "unmatchedComics": 216,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
