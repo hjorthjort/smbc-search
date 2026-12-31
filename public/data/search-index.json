@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T07:26:39.786Z",
+  "generatedAt": "2026-12-31T07:26:32.965Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8016,
-  "totalIndexedComics": 8016,
+  "totalArchiveComics": 8017,
+  "totalIndexedComics": 8017,
   "fields": [
     "comicText",
     "hoverText",
@@ -136281,19 +136281,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "emotion-5",
+      "slug": "emotion-5",
+      "url": "https://www.smbc-comics.com/comic/emotion-5",
+      "title": "Emotion",
+      "date": "2026-12-30",
+      "dateLabel": "December 30, 2026",
+      "thumbnail": "thumbs/emotion-5.webp",
+      "comicText": "HOW ARE YOU\n\nYOU CAN'T HAVE SOME GUY\n\nSO HAPPY?\n\nIN UZBEKISTAN EXPERIENCE\n\nYOUR FEELINGS FOR YOU.\n\nI OUTSOURCED\n\nALL MY NEGATIVE\n\nEMOTIONAL STATES\n\nTO DEVELOPING\n\nCOUNTRIES.\n\n\\ fs\n\nSHUKHRAT/ ITS BOB/\n\nTHIS |S GOING\n\nFEEL SCORNED BY\n\nTO END POORLY.\n\nLOVED ONES/\n\nZARINA/\n\nEXPERIENCE\n\nFOREBODING/\n\nIN?)\n\nPATREON.COM/ZACHWEINERSMITH\n\nSM6C-COMICS.COM\n\nTI OUTSOURCED\n\nexe\n\nIS\n\nTHIS IS GOING\n\niL\n\nWZ\n\nSMBC-COMICS.COM",
+      "hoverText": "Later he outsources all ego to developing world laborers and achieves total oneness.",
+      "voteyText": "/VAN/ SUPPRESSED\n\nHORNINESS, AT ONCE /\n\n(fe /\n\nHORNINES'S, AT ONCE /\n\noye",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-30T07:26:39.786Z",
+  "semanticImportedAt": "2026-12-31T07:26:32.965Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8016,
+      "indexedComics": 8017,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 217,
+      "unmatchedComics": 218,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
