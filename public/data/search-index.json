@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T07:26:32.965Z",
+  "generatedAt": "2027-01-01T07:28:01.657Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8017,
-  "totalIndexedComics": 8017,
+  "totalArchiveComics": 8018,
+  "totalIndexedComics": 8018,
   "fields": [
     "comicText",
     "hoverText",
@@ -136298,19 +136298,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "hero",
+      "slug": "hero",
+      "url": "https://www.smbc-comics.com/comic/hero",
+      "title": "Hero",
+      "date": "2026-12-31",
+      "dateLabel": "December 31, 2026",
+      "thumbnail": "thumbs/hero.webp",
+      "comicText": "IT IS I, REGRESSION-TO-\n\nTHE-MEAN, MAN/\n\nfi\n\n(en\n\nPAZ.\n\nTHIS PURSE-SNATCHING |S\n\nTHERES ONLY FIFTY\n\nUNFORTUNATE, BUT YOU\n\nBUCKS IN HERE/\n\nWILL BOTH BE PLEASED\n\nTO KNOW THAT NATIONWIDE\n\nCRIME-RATES ARE\n\nDESCENDING TOWARD\n\nTHE LONGTERM AVERAGE/\n\n‘LS\n\nbs\n\neer =\n\nYES BUT THE CHANGE\n\nSHOULDN'T YOU\n\nIN THE CHANGE IN\n\nBE FIGHTING VILLAINS\n\nTHE RATE OF INFLATION\n\nOR SOMETHING?\n\nIS MOVING TOWARD\n\nHISTORIC NORMS/\n\nTHEY'RE ALL DEAD/\n\nIN THE LONGRON\n\nef\n\nPATREON.COM/ ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nLi\n\nAa\n\nWZ\n\nONFORTUNATE, BU\n\nSee.\n\nCICA\n\nSHOLLDN'T YOu\n\nIN THE CHAN\n\nSTORIC NORMS/\n\nIN THE LONGRUN",
+      "hoverText": "Grant me that it's clever the way he enters by going up then coming right back down.",
+      "voteyText": "“GASP* MY ARCH NEMESIS,\n\nTHE STANDARD DEVIATOR/\n\nO O\n\nYY\n\noem?)",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2026-12-31T07:26:32.965Z",
+  "semanticImportedAt": "2027-01-01T07:28:01.657Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8017,
+      "indexedComics": 8018,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 218,
+      "unmatchedComics": 219,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
