@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T07:28:01.657Z",
+  "generatedAt": "2027-01-02T07:27:24.215Z",
   "source": "https://www.smbc-comics.com/comic/archive",
-  "totalArchiveComics": 8018,
-  "totalIndexedComics": 8018,
+  "totalArchiveComics": 8019,
+  "totalIndexedComics": 8019,
   "fields": [
     "comicText",
     "hoverText",
@@ -136315,19 +136315,36 @@
       "voteyTextSource": "tesseract",
       "descriptionTextSource": "",
       "semanticTranscriptUrl": ""
+    },
+    {
+      "id": "poem",
+      "slug": "poem",
+      "url": "https://www.smbc-comics.com/comic/poem",
+      "title": "Poem",
+      "date": "2027-01-01",
+      "dateLabel": "January 1, 2027",
+      "thumbnail": "thumbs/poem.webp",
+      "comicText": "SALLY, THIS IS FOR YOU.\n\n*“GASP* THIS LOOKS\n\nA\\I-GENERATED/\n\nA POEM FOR\n\nVALENTINES DAY/\n\nAND TONIGHT, IT WILL SEND\n\nHANK-TRON FOR HOURS AND\n\nHOURS OF SWEET\n\nLOVE-MAKING.\n\nAN\n\nce\n\nPATREON.COM/ZACHWEINERSMITH\n\nSMBC-COMICS.COM\n\nA\n\nOEM Fe\n\nVALENTINES\n\nay\n\n\\ ZN\n\nAND TONIGHT, T WILL SEND.\n\npe\n\nMBC-COMICS.COM",
+      "hoverText": "Someday their grandchildren will enjoy reading the prompts they used for long letters.",
+      "voteyText": "THE SAFE WORD IS\n\n01100001 01101110\n\n01101111 01101101\n\n01101001 01100101\n\nfc \\",
+      "descriptionText": "",
+      "comicTextSource": "tesseract",
+      "voteyTextSource": "tesseract",
+      "descriptionTextSource": "",
+      "semanticTranscriptUrl": ""
     }
   ],
-  "semanticImportedAt": "2027-01-01T07:28:01.657Z",
+  "semanticImportedAt": "2027-01-02T07:27:24.215Z",
   "semanticSource": {
     "name": "ohyesrobot",
     "url": "https://ohyesrobot.ordoliberal.com",
     "note": "AI-generated semantic transcripts are split into visible comic/votey text and visual descriptions where they can be mapped to official SMBC URLs. Official SMBC hover text is kept from the original page.",
     "stats": {
-      "indexedComics": 8018,
+      "indexedComics": 8019,
       "sourceEntries": 7799,
       "parsedTranscripts": 7799,
       "matchedComics": 7799,
-      "unmatchedComics": 219,
+      "unmatchedComics": 220,
       "unmatchedSourceTranscripts": 0,
       "manualComicText": 36,
       "manualVoteyText": 53,
